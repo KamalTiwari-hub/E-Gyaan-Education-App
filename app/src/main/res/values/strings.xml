@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name" translatable="false">E Gyaan</string>
+    <string name="nav_header_desc" translatable="false">Navigation header</string>
+
+    <string name="appId" translatable="false">ca-app-pub-3923842880813008~3127630175</string>
+
+    <string name="showAds" translatable="false">SHOW_ADS</string>
+    <string name="enableSpeak" translatable="false">ENABLE_SPEAK</string>
+    <string name="premiumUser" translatable="false">PREMIUM_USER</string>
+    <string name="myPrefs" translatable="false">MY_PREFS</string>
+    <string name="allowDownload" translatable="false">Allow Download</string>
+    <string name="become_a_premium_user_view_this_book" translatable="false">Become A Premium User To View This Book.</string>
+
+    <string name="nothing_found">Nothing Found</string>
+    <string name="no_bookmarks_found">No Bookmarks Found</string>
+
+</resources>

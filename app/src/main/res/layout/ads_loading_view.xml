@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="110dp"
+    android:layout_height="110dp"
+    android:background="@drawable/btn_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    app:carbon_cornerRadius="10dp"
+    app:carbon_elevation="6dp"
+    app:carbon_elevationShadowColor="@color/white">
+
+    <carbon.widget.TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/main_font"
+        android:text="Ads Break"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <com.tuyenmonkey.mkloader.MKLoader
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="4dp"
+        app:mk_color="@color/white"
+        app:mk_type="TwinFishesSpinner" />
+
+</carbon.widget.LinearLayout>
